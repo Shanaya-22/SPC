@@ -1,0 +1,26 @@
+SPC programming notes
+Program: Ternary maximum and type casting
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Ternary maximum and type casting
+Source file: practical8.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads three integers and uses nested conditional (ternary) operators to select the largest. It casts an integer to float, a float to int (truncating the fractional part), and a character to its integer code.
+
+Inputs
+Sample stdin: '12 25 18'
+
+Build and run
+clang -std=c11 practical8.c -o practical8
+./practical8
+
+Observed output
+Enter three numbers: Maximum number = 25
+Integer to Float = 12.00
+Float to Integer = 5
+Character to Integer = 65
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

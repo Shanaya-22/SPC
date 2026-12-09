@@ -1,0 +1,28 @@
+SPC programming notes
+Program: Print a multiplication table pattern
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Print a multiplication table pattern
+Source file: practical18.c (copied from the provided codessss folder)
+
+Purpose and features
+Nested loops print six rows by six columns. Each cell is the row number multiplied by the column number, followed by a space.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical18.c -o practical18
+./practical18
+
+Observed output
+1 2 3 4 5 6 
+2 4 6 8 10 12 
+3 6 9 12 15 18 
+4 8 12 16 20 24 
+5 10 15 20 25 30 
+6 12 18 24 30 36
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

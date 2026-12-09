@@ -1,0 +1,29 @@
+SPC programming notes
+Program: Read and display student details
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Read and display student details
+Source file: practical3.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads a single-word name, age, and three subject marks with scanf, then prints the values in a labeled, formatted summary. Uses a character array, int, float, and printf precision formatting.
+
+Inputs
+Sample stdin: 'Asha\n19\n88.5 91 84'
+
+Build and run
+clang -std=c11 practical3.c -o practical3
+./practical3
+
+Observed output
+Enter name: Enter age: Enter marks in three subjects: 
+Student Details
+Name: Asha
+Age: 19
+Subject 1 Marks: 88.50
+Subject 2 Marks: 91.00
+Subject 3 Marks: 84.00
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

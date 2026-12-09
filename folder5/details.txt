@@ -1,0 +1,34 @@
+SPC programming notes
+Program: Data sizes and arithmetic
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Data sizes and arithmetic
+Source file: practical5.c (copied from the provided codessss folder)
+
+Purpose and features
+Uses sizeof to display the sizes of int, float, char, double, short int, and long int on the current system. It then demonstrates integer addition, subtraction, multiplication, and division.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical5.c -o practical5
+./practical5
+
+Observed output
+Size of int = 4 bytes
+Size of float = 4 bytes
+Size of char = 1 byte
+Size of double = 8 bytes
+Size of short int = 2 bytes
+Size of long int = 8 bytes
+
+Arithmetic Operations
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

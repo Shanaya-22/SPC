@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Add complex numbers using a structure
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Add complex numbers using a structure
+Source file: practical31.c (copied from the provided codessss folder)
+
+Purpose and features
+A Complex structure holds real and imaginary float components. The program adds corresponding components of the two inputs and prints the sum in a+bi form.
+
+Inputs
+Sample stdin: '2.5 3\n1.25 4.5'
+
+Build and run
+clang -std=c11 practical31.c -o practical31
+./practical31
+
+Observed output
+Enter first complex number (real imag): Enter second complex number (real imag): Sum = 3.75 + 7.50i
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

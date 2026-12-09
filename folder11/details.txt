@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Sum the first N natural numbers with while
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Sum the first N natural numbers with while
+Source file: practical11.c (copied from the provided codessss folder)
+
+Purpose and features
+Starts i and sum at 1 and 0. The while loop adds each integer from 1 through the supplied n and increments i; the final sum is printed.
+
+Inputs
+Sample stdin: '10'
+
+Build and run
+clang -std=c11 practical11.c -o practical11
+./practical11
+
+Observed output
+Enter a number: Sum = 55
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

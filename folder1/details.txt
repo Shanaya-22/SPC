@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Print “Hello, C!”
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Print “Hello, C!”
+Source file: practical1.c (copied from the provided codessss folder)
+
+Purpose and features
+Prints the required greeting to standard output. It demonstrates the basic structure of a C program, the main function, the standard I/O header, and printf.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical1.c -o practical1
+./practical1
+
+Observed output
+Hello, C!
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

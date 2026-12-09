@@ -1,0 +1,26 @@
+SPC programming notes
+Program: User-defined factorial, prime, and swap functions
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: User-defined factorial, prime, and swap functions
+Source file: practical23.c (copied from the provided codessss folder)
+
+Purpose and features
+factorial multiplies integers from 1 to n; isPrime tests divisors only up to the square root; swap exchanges values through pointers. The main function prompts for all three demonstrations.
+
+Inputs
+Sample stdin: '5\n17\n4 9'
+
+Build and run
+clang -std=c11 practical23.c -o practical23
+./practical23
+
+Observed output
+Enter number for factorial: Factorial = 120
+Enter number to check prime: 17 is Prime
+Enter two numbers to swap: Before: a=4 b=9
+After : a=9 b=4
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

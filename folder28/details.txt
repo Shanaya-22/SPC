@@ -1,0 +1,27 @@
+SPC programming notes
+Program: Transpose a matrix
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Transpose a matrix
+Source file: practical28.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads a matrix with r rows and c columns. The output loops swap the traversal order (column first, then row), printing element a[i][j] as the transposed row/column position.
+
+Inputs
+Sample stdin: '2 3\n1 2 3 4 5 6'
+
+Build and run
+clang -std=c11 practical28.c -o practical28
+./practical28
+
+Observed output
+Enter rows and columns: Enter matrix elements:
+Transpose:
+1 4
+2 5
+3 6
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Check an Armstrong number
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Check an Armstrong number
+Source file: practical12.c (copied from the provided codessss folder)
+
+Purpose and features
+Extracts each decimal digit with remainder (%) and integer division, adds the cube of each digit, and compares the sum with the original input. This implementation uses the three-digit Armstrong definition.
+
+Inputs
+Sample stdin: '153'
+
+Build and run
+clang -std=c11 practical12.c -o practical12
+./practical12
+
+Observed output
+Enter a number: Armstrong Number
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

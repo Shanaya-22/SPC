@@ -1,0 +1,25 @@
+SPC programming notes
+Program: Storage classes: auto, static, register, and external global
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Storage classes: auto, static, register, and external global
+Source file: practical24.c (copied from the provided codessss folder)
+
+Purpose and features
+Calls demo three times. The local auto and register variables are initialized on each call; the static local retains and increments its value; global is a file-scope variable accessible to the function.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical24.c -o practical24
+./practical24
+
+Observed output
+auto a = 10, static s = 1, register r = 5, extern global = 100
+auto a = 10, static s = 2, register r = 5, extern global = 100
+auto a = 10, static s = 3, register r = 5, extern global = 100
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

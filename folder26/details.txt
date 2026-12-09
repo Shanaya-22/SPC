@@ -1,0 +1,24 @@
+SPC programming notes
+Program: Find duplicate values in an array
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Find duplicate values in an array
+Source file: practical26.c (copied from the provided codessss folder)
+
+Purpose and features
+Compares each element with later elements using nested loops. A further check prevents printing a duplicate value more than once. Reports None if no repeated value is found.
+
+Inputs
+Sample stdin: '7\n4 2 4 3 2 8 8'
+
+Build and run
+clang -std=c11 practical26.c -o practical26
+./practical26
+
+Observed output
+Enter size of array: Enter 7 elements:
+Duplicate elements: 4 2 8
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

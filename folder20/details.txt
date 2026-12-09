@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Sum even numbers through N
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Sum even numbers through N
+Source file: practical20.c (copied from the provided codessss folder)
+
+Purpose and features
+Loops over even values starting at 2 and increments by 2, adding each to sum until the value exceeds N. Prints the total.
+
+Inputs
+Sample stdin: '20'
+
+Build and run
+clang -std=c11 practical20.c -o practical20
+./practical20
+
+Observed output
+Enter N: Sum of even numbers = 110
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

@@ -1,0 +1,28 @@
+SPC programming notes
+Program: Print a right-angled star triangle
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Print a right-angled star triangle
+Source file: practical16.c (copied from the provided codessss folder)
+
+Purpose and features
+Uses nested loops: the outer loop selects rows 1–6 and the inner loop prints that row’s count of asterisks. A newline ends each row.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical16.c -o practical16
+./practical16
+
+Observed output
+*
+**
+***
+****
+*****
+******
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

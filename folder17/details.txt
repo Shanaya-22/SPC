@@ -1,0 +1,27 @@
+SPC programming notes
+Program: Print a star pyramid pattern
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Print a star pyramid pattern
+Source file: practical17.c (copied from the provided codessss folder)
+
+Purpose and features
+For each of five rows, the first inner loop prints leading spaces and the second prints an increasing number of stars. A newline advances to the next row.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical17.c -o practical17
+./practical17
+
+Observed output
+    *
+   **
+  ***
+ ****
+*****
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

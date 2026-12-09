@@ -1,0 +1,26 @@
+SPC programming notes
+Program: Evaluate equations
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Evaluate equations
+Source file: practical9.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads values for each equation group. Computes V = u + a*t and S = u*t + 0.5*a*t*t, then T = 2*a + V*b + 9*c and H = V*b*b + p*p. Floating-point variables and %.2f format results to two decimals.
+
+Inputs
+Sample stdin: '2 3 4\n1 2 3\n2 1'
+
+Build and run
+clang -std=c11 practical9.c -o practical9
+./practical9
+
+Observed output
+Enter u, a and t: V = 14.00
+S = 32.00
+Enter a, b and c: T = 57.00
+Enter b and p: H = 57.00
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

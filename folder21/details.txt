@@ -1,0 +1,28 @@
+SPC programming notes
+Program: Demonstrate continue, break, and goto
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Demonstrate continue, break, and goto
+Source file: practical21.c (copied from the provided codessss folder)
+
+Purpose and features
+The first loop uses continue to skip 5. The second uses break to stop before printing 7. The final section uses a label and goto to print 1 through 5, illustrating an unconditional jump.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical21.c -o practical21
+./practical21
+
+Observed output
+Using continue (skip 5):
+1 2 3 4 6 7 8 9 10 
+Using break (stop at 7):
+1 2 3 4 5 6 
+Using goto:
+1 2 3 4 5
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

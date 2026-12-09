@@ -1,0 +1,25 @@
+SPC programming notes
+Program: Macros, preprocessor directives, and comments
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Macros, preprocessor directives, and comments
+Source file: practical2.c (copied from the provided codessss folder)
+
+Purpose and features
+Defines PI and NUM with #define, then prints their values and a sum. #include <stdio.h> makes printf available. The source also demonstrates comments and preprocessor constants.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical2.c -o practical2
+./practical2
+
+Observed output
+Value of PI = 3.14
+Value of NUM = 10
+Sum = 15
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

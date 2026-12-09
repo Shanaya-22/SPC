@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Generate a Fibonacci series
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Generate a Fibonacci series
+Source file: practical14.c (copied from the provided codessss folder)
+
+Purpose and features
+Starts with 0 and 1. A for loop prints the current term and computes the next as a+b, shifting the pair forward for the requested number of terms.
+
+Inputs
+Sample stdin: '8'
+
+Build and run
+clang -std=c11 practical14.c -o practical14
+./practical14
+
+Observed output
+Enter number of terms: 0 1 1 2 3 5 8 13
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

@@ -1,0 +1,54 @@
+SPC programming notes
+Program: Arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators
+Source file: practical7.c (copied from the provided codessss folder)
+
+Purpose and features
+Runs each operator group on initialized integers and prints the results. Relational/logical expressions evaluate to 0 or 1; compound assignment changes a; pre-increment/decrement update a before printing; bitwise operations work on integer bits.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical7.c -o practical7
+./practical7
+
+Observed output
+Arithmetic Operators
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Modulus = 0
+
+Relational Operators
+a>b = 1
+a<b = 0
+a==b = 0
+a!=b = 1
+
+Logical Operators
+a>b && b>0 = 1
+a<b || b>0 = 1
+!(a>b) = 0
+
+Assignment Operators
+a+=5 = 15
+a-=5 = 10
+
+Increment and Decrement
+Increment = 11
+Decrement = 10
+
+Bitwise Operators
+AND = 0
+OR = 15
+XOR = 15
+Left Shift = 20
+Right Shift = 5
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Print the first ten Fibonacci numbers
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Print the first ten Fibonacci numbers
+Source file: practical19.c (copied from the provided codessss folder)
+
+Purpose and features
+Initializes a=0 and b=1, prints both, then loops from term 3 to 10. Each next term is their sum, after which the pair is advanced.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical19.c -o practical19
+./practical19
+
+Observed output
+0 1 1 2 3 5 8 13 21 34
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

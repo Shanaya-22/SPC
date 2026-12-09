@@ -1,0 +1,28 @@
+SPC programming notes
+Program: Declare variables, constants, and types
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Declare variables, constants, and types
+Source file: practical4.c (copied from the provided codessss folder)
+
+Purpose and features
+Demonstrates int, float, char, a const local value, a #define macro, and a file-scope global variable. Prints each value with a matching printf format specifier.
+
+Inputs
+No input required; all demonstration values are set in the source.
+
+Build and run
+clang -std=c11 practical4.c -o practical4
+./practical4
+
+Observed output
+Age = 18
+Marks = 85.50
+Grade = A
+PI = 3.14
+Maximum = 50
+Global Variable = 100
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

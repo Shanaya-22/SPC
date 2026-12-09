@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Classify a vowel or consonant with switch
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Classify a vowel or consonant with switch
+Source file: practical15.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads one character and lists lowercase and uppercase vowels as grouped switch cases. The default branch classifies any other entered character as a consonant.
+
+Inputs
+Sample stdin: 'E'
+
+Build and run
+clang -std=c11 practical15.c -o practical15
+./practical15
+
+Observed output
+Enter an alphabet: Vowel
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

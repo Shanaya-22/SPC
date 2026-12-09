@@ -1,0 +1,24 @@
+SPC programming notes
+Program: Prime numbers in an interval using a function
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Prime numbers in an interval using a function
+Source file: practical22.c (copied from the provided codessss folder)
+
+Purpose and features
+isPrime rejects values at or below 1 and tries divisors from 2 through the square root (i*i <= n). The main loop applies it to every value in the requested inclusive range and prints primes.
+
+Inputs
+Sample stdin: '10 30'
+
+Build and run
+clang -std=c11 practical22.c -o practical22
+./practical22
+
+Observed output
+Enter lower and upper limit: Prime numbers between 10 and 30:
+11 13 17 19 23 29
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

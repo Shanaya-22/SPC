@@ -1,0 +1,24 @@
+SPC programming notes
+Program: Grade using if/else and switch
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Grade using if/else and switch
+Source file: practical10.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads a mark, maps it to A/B/C/D/F using descending threshold checks, then uses switch to print a matching remark. This demonstrates a selection ladder followed by multiway selection.
+
+Inputs
+Sample stdin: '86'
+
+Build and run
+clang -std=c11 practical10.c -o practical10
+./practical10
+
+Observed output
+Enter marks: Grade = B
+Very Good
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

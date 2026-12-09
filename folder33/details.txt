@@ -1,0 +1,40 @@
+SPC programming notes
+Program: Menu-driven standard string functions
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Menu-driven standard string functions
+Source file: practical33.c (copied from the provided codessss folder)
+
+Purpose and features
+Repeats a menu until choice 0. Demonstrates strlen for length, strcat for concatenation, strcpy for copying, strcmp for comparison, and a manual character-swap loop for reversal. fgets reads full lines and strcspn removes the newline.
+
+Inputs
+Sample stdin: '1\nCodex\n0'
+
+Build and run
+clang -std=c11 practical33.c -o practical33
+./practical33
+
+Observed output
+
+===== String Menu =====
+1. Length (strlen)
+2. Concatenate (strcat)
+3. Copy (strcpy)
+4. Compare (strcmp)
+5. Reverse (strrev style)
+0. Exit
+Enter choice: Enter string: Length = 5
+
+===== String Menu =====
+1. Length (strlen)
+2. Concatenate (strcat)
+3. Copy (strcpy)
+4. Compare (strcmp)
+5. Reverse (strrev style)
+0. Exit
+Enter choice: Exiting...
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

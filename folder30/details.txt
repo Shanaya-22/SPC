@@ -1,0 +1,23 @@
+SPC programming notes
+Program: Add two distances using a structure
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Add two distances using a structure
+Source file: practical30.c (copied from the provided codessss folder)
+
+Purpose and features
+Stores feet and inches in a Distance structure, adds corresponding components, and normalizes inches of 12 or more by carrying whole feet into the feet total.
+
+Inputs
+Sample stdin: '5 8.5\n3 7.75'
+
+Build and run
+clang -std=c11 practical30.c -o practical30
+./practical30
+
+Observed output
+Enter first distance (feet inch): Enter second distance (feet inch): Sum of distances = 9 feet 4.25 inch
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.

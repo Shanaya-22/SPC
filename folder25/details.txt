@@ -1,0 +1,33 @@
+SPC programming notes
+Program: Student marks summary and 2D matrix addition
+
+Follow the input, processing, and printed result in order. The comments call attention to the key idea used by this program.
+
+Program: Student marks summary and 2D matrix addition
+Source file: practical25.c (copied from the provided codessss folder)
+
+Purpose and features
+Reads marks into a 1D array, accumulating total and finding highest and lowest values; computes average using a float cast. Then reads two matrices of the same dimensions and adds corresponding cells in nested loops.
+
+Inputs
+Sample stdin: '4\n78 92 85 65\n2 2\n1 2 3 4\n5 6 7 8'
+
+Build and run
+clang -std=c11 practical25.c -o practical25
+./practical25
+
+Observed output
+Enter number of students: Enter marks:
+Total = 320
+Average = 80.00
+Highest = 92
+Lowest = 65
+
+Enter rows and columns of matrices: Enter first matrix:
+Enter second matrix:
+Sum of matrices:
+6 8 
+10 12
+
+Output snapshot
+See output.png. It is a visual rendering of the captured program output for the sample input above.
